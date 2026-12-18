@@ -3,6 +3,7 @@ import { Fira_Mono, Inter, JetBrains_Mono, Poppins } from "next/font/google";
 import { MotionProvider } from "@/components/motion-provider";
 import { Nav } from "@/components/ui/nav";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site-identity";
 
 /* Geometric for the mark, grotesque for reading, mono for anything metered. */
 const poppins = Poppins({
@@ -36,7 +37,7 @@ const DESCRIPTION =
   "Tokens meter what your AI consumed. quirq meters what it delivered: verified against captured state, priced by the person who wanted it, costed all-in.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://quirq.ai"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "quirq · work at light speed",
     template: "%s · quirq",
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "quirq · work at light speed",
     description: DESCRIPTION,
-    url: "https://quirq.ai",
+    url: SITE_URL,
     type: "website",
     images: [{ url: "/assets/og.jpg", width: 1200, height: 630 }],
   },

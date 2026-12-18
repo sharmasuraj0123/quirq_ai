@@ -37,6 +37,7 @@ export async function generateMetadata({
   };
 
   return {
+    alternates: { canonical: `https://www.quirq.ai/research/${post.slug}` },
     title: post.title,
     description: post.dek,
     openGraph: {

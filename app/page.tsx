@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { FrameOneHome } from "@/components/home/frame-one-home";
+import { StructuredData } from "@/components/structured-data";
+import { SITE_IDENTITY, SITE_URL } from "@/lib/site-identity";
 
 /** Assembled from two strings the page itself says out loud. */
 const DESCRIPTION =
@@ -10,10 +12,16 @@ export const metadata: Metadata = {
   // written for this route, and anything set here would run through the
   // "%s · quirq" template and print the brand twice.
   description: DESCRIPTION,
+  alternates: { canonical: `${SITE_URL}/` },
   openGraph: { description: DESCRIPTION },
   twitter: { description: DESCRIPTION },
 };
 
 export default function Page() {
-  return <FrameOneHome />;
+  return (
+    <>
+      <StructuredData data={SITE_IDENTITY} />
+      <FrameOneHome />
+    </>
+  );
 }

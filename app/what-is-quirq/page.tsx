@@ -4,6 +4,7 @@ import { SiteFooter } from "@/components/ui/footer";
 import { WhatHero, WhatProblem, WhatUnit, WhatNumbers, WhatRun } from "./beats";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://www.quirq.ai/what-is-quirq" },
   title: "What is quirq",
   description:
     "The unit of verified work: a human budgets an outcome, the workspace verifies it against captured state, and V x B quirqs are minted. Same stage, the explainer cut.",

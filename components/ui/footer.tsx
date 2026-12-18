@@ -18,6 +18,7 @@ type FooterLink = {
  * now their route in.
  */
 const LINKS: readonly FooterLink[] = [
+  { href: "/about", label: "About", newTab: false },
   { href: "/demo", label: "Demo", newTab: false },
   { href: "https://docs.quirq.ai", label: "Docs", newTab: true },
   { href: "/whitepaper", label: "Whitepaper", newTab: false },
@@ -36,7 +37,7 @@ export function SiteFooter({
   note = (
     <>
       Tokens meter consumption.{" "}
-      <span className="glass-text">Quirqs meter delivery.</span>
+      <span className="glass-text normal-case">quirqs meter delivery.</span>
     </>
   ),
   trailing = <SocialLinks />,

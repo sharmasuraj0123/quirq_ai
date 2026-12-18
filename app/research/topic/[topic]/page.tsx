@@ -23,6 +23,7 @@ export async function generateMetadata({
   if (!topic) return {};
 
   return {
+    alternates: { canonical: `https://www.quirq.ai/research/topic/${topic.slug}` },
     title: `Research: ${topic.label}`,
     description: topic.blurb,
   };

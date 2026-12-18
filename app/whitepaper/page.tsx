@@ -5,6 +5,7 @@ import { Reveal, Rise } from "@/components/ui/primitives";
 import { SECTIONS, WHITEPAPER, readingMinutes } from "@/lib/whitepaper";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://www.quirq.ai/whitepaper" },
   title: "Whitepaper",
   description: WHITEPAPER.dek,
   openGraph: {
