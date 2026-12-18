@@ -11,6 +11,22 @@ const nextConfig: NextConfig = {
   // but never hydrates.
   allowedDevOrigins: ["*.dev.workspace.helloxo.nl"],
 
+  // The long-form writings are served by quirq.xyz and declare quirq.ai/<slug>/
+  // as their canonical address. Fallback rewrites run only when nothing on this
+  // site matches, so this site's own pages always win. quirq.xyz redirects to a
+  // trailing slash and Next strips one by default, which would loop forever, so
+  // the slash is left alone here and passed through.
+  skipTrailingSlashRedirect: true,
+
+  async rewrites() {
+    return {
+      fallback: [
+        { source: "/:path*/", destination: "https://www.quirq.xyz/:path*/" },
+        { source: "/:path*", destination: "https://www.quirq.xyz/:path*" },
+      ],
+    };
+  },
+
   async redirects() {
     return [
       {
