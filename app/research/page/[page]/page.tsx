@@ -29,6 +29,7 @@ export async function generateMetadata({
   if (!resolveIndex({ page })) return {};
 
   return {
+    alternates: { canonical: `https://www.quirq.ai/research/page/${page}` },
     title: `Research, page ${page}`,
     description: `Page ${page} of the research program behind quirq: experiments, frameworks, and field notes, each with its falsifier.`,
   };

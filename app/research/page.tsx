@@ -4,6 +4,7 @@ import { ResearchIndexView } from "@/components/research/index-view";
 import { resolveIndex } from "@/lib/research";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://www.quirq.ai/research" },
   title: "Research",
   description:
     "Experiments, frameworks, and field notes from the research program behind quirq. Every claim ships with its falsifier.",

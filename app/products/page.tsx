@@ -5,6 +5,7 @@ const DESCRIPTION =
   "Deploy an agentic workforce environment two ways: XO Cloud (Managed) and self-serve, or licensed onto infrastructure you already own and stood up by our engineers. Any harness, any model, any cloud.";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://www.quirq.ai/products" },
   title: "Products",
   description: DESCRIPTION,
   openGraph: {

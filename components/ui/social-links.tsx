@@ -67,7 +67,7 @@ export function SocialLinks({ className }: { className?: string } = {}) {
     .join(" ");
 
   return (
-    <div className={classes} role="group" aria-label="Quirq social links">
+    <div className={classes} role="group" aria-label="quirq social links">
       {SOCIAL_LINKS.map((link) => {
         const Icon = SOCIAL_ICONS[link.label];
 
@@ -77,7 +77,7 @@ export function SocialLinks({ className }: { className?: string } = {}) {
             href={link.href}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Quirq on ${link.label} (opens in a new tab)`}
+            aria-label={`quirq on ${link.label} (opens in a new tab)`}
             className="grid size-11 shrink-0 place-items-center rounded-full text-faint transition-colors hover:text-ink focus-visible:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
             <Icon className="size-[18px]" />
